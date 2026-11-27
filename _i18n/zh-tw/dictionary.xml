@@ -889,4 +889,9 @@
   <block id="13cccf82829c452d3aec19fec4f5c89c" category="paragraph">Cloud Volumes ONTAP 9.16.1 P13 修補程式現已開放給所有雲端服務供應商升級。主控台將提示您將現有系統升級至此修補程式版本。</block>
   <block id="fc8e67b0bd5bbf26831e34a1066ac996" category="inline-link-macro">檢視 P13 修補程式中已修正的錯誤清單</block>
   <block id="bf44c877f50abe9dc5ccb90ef97cdffa" category="paragraph"><block ref="0d259c288204b1a79febc5f98a1e71dc" category="inline-link-macro-rx"></block>（需要登入 NetApp Support Site）。</block>
+  <block id="fa8e0870998c1b390486f17e489a39a0" category="section-title">9.16.1 P16HF1（2026年11月2日）</block>
+  <block id="7e3f3848e49cea1639242c469ba3398f" category="paragraph">適用於所有雲端供應商的 Cloud Volumes ONTAP 9.16.1 P16HF1 修補程式現已發布。此修補程式與 ONTAP 9.16.1 Hotfix 相容。</block>
+  <block id="8ad3eb5eca42a4379abc9f1c9a2f829a" category="paragraph">對於您的 Cloud Volumes ONTAP 系統，控制台可能會提示您升級到此 Hotfix。但是，此 Hotfix 僅在控制台代理程式版本為 4.12.0 或更新版本時才支援。如果控制台代理程式版本低於 4.12.0，請忽略此提示。</block>
+  <block id="08853958e0db62fd50058fd45b355d7a" category="inline-link-macro">Console 代理 4.12.0</block>
+  <block id="8e8b20b71032c4ee10ed609d1fc74995" category="paragraph"><block ref="8e8b20b71032c4ee10ed609d1fc74995" category="inline-link-macro-rx"></block></block>
 </blocks>
